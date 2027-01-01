@@ -1,0 +1,7 @@
+{
+  "city": "London",
+  "temperature": 15,
+  "unit": "C",
+  "condition": "Cloudy",
+  "humidity": 72
+}

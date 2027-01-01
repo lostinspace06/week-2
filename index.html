@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weather & Task App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Weather & Task App</h1>
+  </header>
+  <main>
+    <section id="weather-panel">
+      <h2>Weather</h2>
+      <div class="form-row">
+        <label for="city-select">City:</label>
+        <select id="city-select">
+          <option value="london">London</option>
+          <option value="new_york">New York</option>
+          <option value="malformed">Malformed (test)</option>
+        </select>
+        <button id="fetch-btn">Fetch</button>
+      </div>
+      <div id="weather-status"></div>
+      <div id="weather-result" class="hidden">
+        <table>
+          <tbody>
+            <tr><th>City</th><td id="w-city"></td></tr>
+            <tr><th>Temperature</th><td id="w-temp"></td></tr>
+            <tr><th>Condition</th><td id="w-condition"></td></tr>
+            <tr><th>Humidity</th><td id="w-humidity"></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div id="weather-error" class="hidden">
+        <p id="error-msg" class="error-text"></p>
+        <button id="retry-btn">Retry</button>
+      </div>
+    </section>
+
+    <section id="task-panel">
+      <h2>Tasks</h2>
+      <div class="form-row">
+        <input type="text" id="task-input" placeholder="New task..." autocomplete="off">
+        <button id="add-task-btn">Add</button>
+      </div>
+      <p id="task-validation" class="error-text hidden">Task name cannot be blank.</p>
+      <div class="filter-row">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="open">Open</button>
+        <button class="filter-btn" data-filter="completed">Completed</button>
+      </div>
+      <ul id="task-list"></ul>
+    </section>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
